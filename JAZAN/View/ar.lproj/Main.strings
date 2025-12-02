@@ -1,0 +1,66 @@
+
+/* الصف = "UIButton"; normalTitle = "تسجيل الدخول"; ObjectID = "09S-Va-BuV"; */
+"09S-Va-BuV.normalTitle" = "تسجيل الدخول";
+
+/* الصف = "UILabel"; text = "الرئيسية"; ObjectID = "6ij-zm-cQk"; */
+"6ij-zm-cQk.text" = "الرئيسية";
+
+/* الصف = "UITextField"; placeholder = "كلمة المرور"; ObjectID = "ABD-bQ-DJ8"; */
+"ABD-bQ-DJ8.placeholder" = "كلمة المرور";
+
+/* الصف = "UILabel"; text = "رسالة:"; ObjectID = "Cb9-5k-0Xr"; */
+"Cb9-5k-0Xr.text" = "محتوي البلاغ:";
+
+/* الصف = "UITextField"; placeholder = "رقم الجوال"; ObjectID = "ESv-Bp-krM"; */
+"ESv-Bp-krM.placeholder" = "رقم الجوال";
+
+/* الصف = "UILabel"; text = "صور التوعية"; ObjectID = "Gon-LI-FHx"; */
+"Gon-LI-FHx.text" = "صور التوعية";
+
+/* الصف = "UITabBarItem"; title = "الدردشة"; ObjectID = "IRR-SU-UcM"; */
+"IRR-SU-UcM.title" = "الدردشة";
+
+/* الصف = "UIButton"; normalTitle = "الإنجليزية"; ObjectID = "Jca-xc-TSd"; */
+"Jca-xc-TSd.normalTitle" = "الإنجليزية";
+
+/* الصف = "UILabel"; text = "نوع الطلب:"; ObjectID = "Lmt-FF-ofk"; */
+"Lmt-FF-ofk.text" = "نوع البلاغ:";
+
+/* الصف = "UILabel"; text = "المطالبة"; ObjectID = "MWx-4H-mow"; */
+"MWx-4H-mow.text" = "البلاغ";
+
+/* الصف = "UILabel"; text = "المرفقات:"; ObjectID = "ObI-cd-wAY"; */
+"ObI-cd-wAY.text" = "المرفق:";
+
+/* الصف = "UITabBarItem"; title = "المطالبة"; ObjectID = "QSd-mF-fIl"; */
+"QSd-mF-fIl.title" = "إبلاغ";
+
+/* الصف = "UILabel"; text = "الدردشة"; ObjectID = "Qqs-XZ-CQc"; */
+"Qqs-XZ-CQc.text" = "الدردشة";
+
+/* الصف = "UIButton"; normalTitle = "المتابعة كضيف"; ObjectID = "REe-FH-RNX"; */
+"REe-FH-RNX.normalTitle" = "المتابعة كضيف";
+
+/* الصف = "UILabel"; text = "العنوان:"; ObjectID = "Riw-3c-gyy"; */
+"Riw-3c-gyy.text" = "عنوان البلاغ:";
+
+/* الصف = "UILabel"; text = "فيديو التوعية"; ObjectID = "TZq-e7-lcC"; */
+"TZq-e7-lcC.text" = "فيديو التوعية";
+
+/* الصف = "UILabel"; text = "اختر "; ObjectID = "YmX-xc-x6Q"; */
+"YmX-xc-x6Q.text" = "اختر ";
+
+/* الصف = "UILabel"; text = "ملفات PDF التوعية"; ObjectID = "a1I-fz-ftd"; */
+"a1I-fz-ftd.text" = "ملفات PDF التوعية";
+
+/* الصف = "UIButton"; normalTitle = "إرسال"; ObjectID = "bz2-dy-Hti"; */
+"bz2-dy-Hti.normalTitle" = "إرسال";
+
+/* الصف = "UITabBarItem"; title = "الرئيسية"; ObjectID = "e3h-j1-83K"; */
+"e3h-j1-83K.title" = "الرئيسية";
+
+/* الصف = "UITextField"; placeholder = "اكتب رسالتك هنا"; ObjectID = "egD-cH-JaR"; */
+"egD-cH-JaR.placeholder" = "اكتب رسالتك هنا";
+
+/* Class = "UIButton"; normalTitle = "العربية"; ObjectID = "uVd-iL-vRS"; */
+"uVd-iL-vRS.normalTitle" = "العربية";

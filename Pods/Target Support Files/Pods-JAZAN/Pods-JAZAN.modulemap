@@ -1,0 +1,6 @@
+framework module Pods_JAZAN {
+  umbrella header "Pods-JAZAN-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Segoe UI Bold.ttf">
+            <string>SegoeUI-Bold</string>
+        </array>
+        <array key="Segoe UI.ttf">
+            <string>SegoeUI</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="HomeMenuCell" id="gTV-IL-0wX" customClass="HomeMenuCell" customModule="JAZAN" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="191" height="161"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="191" height="161"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cKf-Z2-tzJ">
+                        <rect key="frame" x="0.0" y="0.0" width="191" height="161"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Rti-C9-2Kt">
+                                <rect key="frame" x="0.0" y="0.0" width="191" height="161"/>
+                            </imageView>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oMs-Ic-a28" customClass="CustomGradient" customModule="JAZAN" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="191" height="161"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="FirstColor">
+                                        <color key="value" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="SecondColor">
+                                        <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <stackView hidden="YES" opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="ldf-yy-gk8">
+                                <rect key="frame" x="15" y="115.5" width="171" height="35.5"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Menu" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="12" translatesAutoresizingMaskIntoConstraints="NO" id="2z9-QV-OcY" customClass="LabelFont" customModule="JAZAN" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="0.0" width="171" height="19"/>
+                                        <fontDescription key="fontDescription" name="SegoeUI-Bold" family="Segoe UI" pointSize="16"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="boolean" keyPath="isBold" value="YES"/>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="FontSize">
+                                                <real key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Menu" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumFontSize="12" translatesAutoresizingMaskIntoConstraints="NO" id="QkY-gl-f1y" customClass="LabelFont" customModule="JAZAN" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="19" width="171" height="16.5"/>
+                                        <fontDescription key="fontDescription" name="SegoeUI" family="Segoe UI" pointSize="14"/>
+                                        <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="boolean" keyPath="isBold" value="YES"/>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="FontSize">
+                                                <real key="value" value="16"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="Rti-C9-2Kt" secondAttribute="trailing" id="3Nu-8X-VAy"/>
+                            <constraint firstAttribute="trailing" secondItem="ldf-yy-gk8" secondAttribute="trailing" constant="5" id="6OH-JN-h8c"/>
+                            <constraint firstAttribute="trailing" secondItem="oMs-Ic-a28" secondAttribute="trailing" id="78B-cm-Iyv"/>
+                            <constraint firstItem="oMs-Ic-a28" firstAttribute="leading" secondItem="cKf-Z2-tzJ" secondAttribute="leading" id="AhS-tp-SqE"/>
+                            <constraint firstItem="Rti-C9-2Kt" firstAttribute="leading" secondItem="cKf-Z2-tzJ" secondAttribute="leading" id="BEy-CF-cUo"/>
+                            <constraint firstAttribute="bottom" secondItem="Rti-C9-2Kt" secondAttribute="bottom" id="PZV-4m-KJz"/>
+                            <constraint firstItem="Rti-C9-2Kt" firstAttribute="top" secondItem="cKf-Z2-tzJ" secondAttribute="top" id="PyJ-uM-j3Q"/>
+                            <constraint firstItem="oMs-Ic-a28" firstAttribute="top" secondItem="cKf-Z2-tzJ" secondAttribute="top" id="WoH-Xz-8XJ"/>
+                            <constraint firstAttribute="bottom" secondItem="ldf-yy-gk8" secondAttribute="bottom" constant="10" id="ZHv-E2-YGW"/>
+                            <constraint firstItem="ldf-yy-gk8" firstAttribute="leading" secondItem="cKf-Z2-tzJ" secondAttribute="leading" constant="15" id="eml-KR-tUR"/>
+                            <constraint firstAttribute="bottom" secondItem="oMs-Ic-a28" secondAttribute="bottom" id="nvO-nN-hyh"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="CornerRaduis">
+                                <real key="value" value="4"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetWidth">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOffsetHeight">
+                                <real key="value" value="2"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadowColor">
+                                <color key="value" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="0.40000000000000002"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="cKf-Z2-tzJ" secondAttribute="trailing" id="2jJ-G3-OzQ"/>
+                <constraint firstItem="cKf-Z2-tzJ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="55H-cw-HtS"/>
+                <constraint firstAttribute="bottom" secondItem="cKf-Z2-tzJ" secondAttribute="bottom" id="76g-cH-B41"/>
+                <constraint firstItem="cKf-Z2-tzJ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Ndu-eo-V6t"/>
+            </constraints>
+            <size key="customSize" width="191" height="161"/>
+            <connections>
+                <outlet property="mImageView" destination="Rti-C9-2Kt" id="SPZ-Dj-k1C"/>
+            </connections>
+            <point key="canvasLocation" x="29.710144927536234" y="83.370535714285708"/>
+        </collectionViewCell>
+    </objects>
+</document>

@@ -1,0 +1,1036 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		414C49E271A857C82E62581F /* Pods_JAZAN_JAZANUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 48D2F662CA559A52E7D9A220 /* Pods_JAZAN_JAZANUITests.framework */; };
+		7620FA2EF6EAA13585AC4E8E /* Pods_JAZAN.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5BF717C54285DE2A92F0507 /* Pods_JAZAN.framework */; };
+		8D344C58397A677A351BA7BF /* Pods_JAZANTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2DBC4926B90D1D3A41BDA02A /* Pods_JAZANTests.framework */; };
+		AAE059922B7A6E7E00C05B0C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059912B7A6E7E00C05B0C /* AppDelegate.swift */; };
+		AAE059942B7A6E7E00C05B0C /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059932B7A6E7E00C05B0C /* SceneDelegate.swift */; };
+		AAE059962B7A6E7E00C05B0C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059952B7A6E7E00C05B0C /* ViewController.swift */; };
+		AAE059992B7A6E7E00C05B0C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AAE059972B7A6E7E00C05B0C /* Main.storyboard */; };
+		AAE0599B2B7A6E8100C05B0C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAE0599A2B7A6E8100C05B0C /* Assets.xcassets */; };
+		AAE0599E2B7A6E8100C05B0C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AAE0599C2B7A6E8100C05B0C /* LaunchScreen.storyboard */; };
+		AAE059A92B7A6E8100C05B0C /* JAZANTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059A82B7A6E8100C05B0C /* JAZANTests.swift */; };
+		AAE059B32B7A6E8100C05B0C /* JAZANUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059B22B7A6E8100C05B0C /* JAZANUITests.swift */; };
+		AAE059B52B7A6E8100C05B0C /* JAZANUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE059B42B7A6E8100C05B0C /* JAZANUITestsLaunchTests.swift */; };
+		AAF81A662B91055200B095D8 /* JAZAN-LOGO.png in Resources */ = {isa = PBXBuildFile; fileRef = AAF81A652B91055200B095D8 /* JAZAN-LOGO.png */; };
+		AAF81A682B9106CC00B095D8 /* Backround.jpeg in Resources */ = {isa = PBXBuildFile; fileRef = AAF81A672B9106CB00B095D8 /* Backround.jpeg */; };
+		AAF81A6A2B9107AF00B095D8 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAF81A692B9107AF00B095D8 /* Colors.xcassets */; };
+		AAF81A6C2B91091200B095D8 /* SplachVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A6B2B91091200B095D8 /* SplachVC.swift */; };
+		AAF81A6E2B91092400B095D8 /* LangaugeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A6D2B91092400B095D8 /* LangaugeVC.swift */; };
+		AAF81A702B91094C00B095D8 /* LoginVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A6F2B91094C00B095D8 /* LoginVC.swift */; };
+		AAF81A722B910B8400B095D8 /* NavigationManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A712B910B8400B095D8 /* NavigationManger.swift */; };
+		AAF81A752B910D6600B095D8 /* Localizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A732B910D6600B095D8 /* Localizer.swift */; };
+		AAF81A762B910D6600B095D8 /* Languages.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A742B910D6600B095D8 /* Languages.swift */; };
+		AAF81A782B910D7800B095D8 /* DefaultManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A772B910D7800B095D8 /* DefaultManger.swift */; };
+		AAF81A7A2B910DD900B095D8 /* ConfigManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A792B910DD900B095D8 /* ConfigManger.swift */; };
+		AAF81A7C2B910E9F00B095D8 /* UtilitsManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A7B2B910E9F00B095D8 /* UtilitsManger.swift */; };
+		AAF81A7E2B910EE000B095D8 /* AppColorManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A7D2B910EE000B095D8 /* AppColorManger.swift */; };
+		AAF81A802B910F3400B095D8 /* Extensions+TextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A7F2B910F3300B095D8 /* Extensions+TextField.swift */; };
+		AAF81A822B911AE600B095D8 /* HomeTabBarVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A812B911AE500B095D8 /* HomeTabBarVC.swift */; };
+		AAF81A842B9125C700B095D8 /* LoginModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A832B9125C700B095D8 /* LoginModel.swift */; };
+		AAF81A8A2B9126EA00B095D8 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A852B9126E900B095D8 /* Result.swift */; };
+		AAF81A8B2B9126EA00B095D8 /* AppApi.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A862B9126E900B095D8 /* AppApi.swift */; };
+		AAF81A8C2B9126EA00B095D8 /* Connectivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A872B9126E900B095D8 /* Connectivity.swift */; };
+		AAF81A8D2B9126EA00B095D8 /* Url.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A882B9126E900B095D8 /* Url.swift */; };
+		AAF81A8E2B9126EA00B095D8 /* DataResponseErorr.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A892B9126E900B095D8 /* DataResponseErorr.swift */; };
+		AAF81A902B912E7A00B095D8 /* AlertManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A8F2B912E7A00B095D8 /* AlertManger.swift */; };
+		AAF81A922B912EFE00B095D8 /* HelperManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A912B912EFE00B095D8 /* HelperManger.swift */; };
+		AAF81A942B92574300B095D8 /* ChatModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A932B92574300B095D8 /* ChatModel.swift */; };
+		AAF81A962B92583F00B095D8 /* ChatVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A952B92583F00B095D8 /* ChatVC.swift */; };
+		AAF81A982B92B0FF00B095D8 /* imageManger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A972B92B0FE00B095D8 /* imageManger.swift */; };
+		AAF81A9A2B92C17900B095D8 /* ClaimVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A992B92C17900B095D8 /* ClaimVC.swift */; };
+		AAF81A9C2B92D81C00B095D8 /* HomeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81A9B2B92D81C00B095D8 /* HomeModel.swift */; };
+		AAF81A9E2B92E49700B095D8 /* RN.png in Resources */ = {isa = PBXBuildFile; fileRef = AAF81A9D2B92E49600B095D8 /* RN.png */; };
+		AAF81AA02B92E4A500B095D8 /* DM.png in Resources */ = {isa = PBXBuildFile; fileRef = AAF81A9F2B92E4A400B095D8 /* DM.png */; };
+		AAF81AA22B92E64B00B095D8 /* HomeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81AA12B92E64B00B095D8 /* HomeVC.swift */; };
+		AAF81AA42B92E7D100B095D8 /* رقابة نووية.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AAF81AA32B92E7D100B095D8 /* رقابة نووية.jpg */; };
+		AAF81AA72B92E96F00B095D8 /* HomeMenuCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81AA52B92E96E00B095D8 /* HomeMenuCell.swift */; };
+		AAF81AA82B92E96F00B095D8 /* HomeMenuCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = AAF81AA62B92E96E00B095D8 /* HomeMenuCell.xib */; };
+		AAF81AAA2B92F34600B095D8 /* Extensions+Cardview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81AA92B92F34500B095D8 /* Extensions+Cardview.swift */; };
+		AAF81AAC2B92F88F00B095D8 /* NextVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF81AAB2B92F88F00B095D8 /* NextVC.swift */; };
+		AAF81AB12B92FF3100B095D8 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AAF81AB32B92FF3100B095D8 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AAE059A52B7A6E8100C05B0C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAE059862B7A6E7D00C05B0C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAE0598D2B7A6E7E00C05B0C;
+			remoteInfo = Ajeer;
+		};
+		AAE059AF2B7A6E8100C05B0C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AAE059862B7A6E7D00C05B0C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AAE0598D2B7A6E7E00C05B0C;
+			remoteInfo = Ajeer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		074CF7B64B3049D088EC4C9A /* Pods-AjeerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AjeerTests.debug.xcconfig"; path = "Target Support Files/Pods-AjeerTests/Pods-AjeerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		2DBC4926B90D1D3A41BDA02A /* Pods_JAZANTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JAZANTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3025A9893D97087CB994459A /* Pods-Ajeer-AjeerUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajeer-AjeerUITests.release.xcconfig"; path = "Target Support Files/Pods-Ajeer-AjeerUITests/Pods-Ajeer-AjeerUITests.release.xcconfig"; sourceTree = "<group>"; };
+		468E4EB62F7C94060BB0360F /* Pods-Ajeer-AjeerUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajeer-AjeerUITests.debug.xcconfig"; path = "Target Support Files/Pods-Ajeer-AjeerUITests/Pods-Ajeer-AjeerUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		48D2F662CA559A52E7D9A220 /* Pods_JAZAN_JAZANUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JAZAN_JAZANUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		49984ABD8F2902E89B7EE0B1 /* Pods-JAZAN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZAN.release.xcconfig"; path = "Target Support Files/Pods-JAZAN/Pods-JAZAN.release.xcconfig"; sourceTree = "<group>"; };
+		7092F539C15126661627F898 /* Pods-JAZAN-JAZANUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZAN-JAZANUITests.release.xcconfig"; path = "Target Support Files/Pods-JAZAN-JAZANUITests/Pods-JAZAN-JAZANUITests.release.xcconfig"; sourceTree = "<group>"; };
+		78B767BE1222D30B12BABB70 /* Pods-Ajeer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajeer.release.xcconfig"; path = "Target Support Files/Pods-Ajeer/Pods-Ajeer.release.xcconfig"; sourceTree = "<group>"; };
+		7D6BB589F2501944AEB1AD2D /* Pods-JAZAN-JAZANUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZAN-JAZANUITests.debug.xcconfig"; path = "Target Support Files/Pods-JAZAN-JAZANUITests/Pods-JAZAN-JAZANUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		8B53914D0F3191B0662A51CE /* Pods-JAZAN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZAN.debug.xcconfig"; path = "Target Support Files/Pods-JAZAN/Pods-JAZAN.debug.xcconfig"; sourceTree = "<group>"; };
+		9C1E78F01C9E587D382584A9 /* Pods-JAZANTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZANTests.release.xcconfig"; path = "Target Support Files/Pods-JAZANTests/Pods-JAZANTests.release.xcconfig"; sourceTree = "<group>"; };
+		A5BF717C54285DE2A92F0507 /* Pods_JAZAN.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JAZAN.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAA11AEC2B9762DB00B23FF6 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Main.strings; sourceTree = "<group>"; };
+		AAE0598E2B7A6E7E00C05B0C /* JAZAN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JAZAN.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAE059912B7A6E7E00C05B0C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AAE059932B7A6E7E00C05B0C /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AAE059952B7A6E7E00C05B0C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		AAE059982B7A6E7E00C05B0C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		AAE0599A2B7A6E8100C05B0C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AAE0599D2B7A6E8100C05B0C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		AAE0599F2B7A6E8100C05B0C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AAE059A42B7A6E8100C05B0C /* JAZANTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JAZANTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAE059A82B7A6E8100C05B0C /* JAZANTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JAZANTests.swift; sourceTree = "<group>"; };
+		AAE059AE2B7A6E8100C05B0C /* JAZANUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JAZANUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAE059B22B7A6E8100C05B0C /* JAZANUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JAZANUITests.swift; sourceTree = "<group>"; };
+		AAE059B42B7A6E8100C05B0C /* JAZANUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JAZANUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		AAF81A652B91055200B095D8 /* JAZAN-LOGO.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "JAZAN-LOGO.png"; sourceTree = "<group>"; };
+		AAF81A672B9106CB00B095D8 /* Backround.jpeg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = Backround.jpeg; sourceTree = "<group>"; };
+		AAF81A692B9107AF00B095D8 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
+		AAF81A6B2B91091200B095D8 /* SplachVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplachVC.swift; sourceTree = "<group>"; };
+		AAF81A6D2B91092400B095D8 /* LangaugeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LangaugeVC.swift; sourceTree = "<group>"; };
+		AAF81A6F2B91094C00B095D8 /* LoginVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginVC.swift; sourceTree = "<group>"; };
+		AAF81A712B910B8400B095D8 /* NavigationManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationManger.swift; sourceTree = "<group>"; };
+		AAF81A732B910D6600B095D8 /* Localizer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Localizer.swift; sourceTree = "<group>"; };
+		AAF81A742B910D6600B095D8 /* Languages.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Languages.swift; sourceTree = "<group>"; };
+		AAF81A772B910D7800B095D8 /* DefaultManger.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DefaultManger.swift; sourceTree = "<group>"; };
+		AAF81A792B910DD900B095D8 /* ConfigManger.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConfigManger.swift; sourceTree = "<group>"; };
+		AAF81A7B2B910E9F00B095D8 /* UtilitsManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilitsManger.swift; sourceTree = "<group>"; };
+		AAF81A7D2B910EE000B095D8 /* AppColorManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColorManger.swift; sourceTree = "<group>"; };
+		AAF81A7F2B910F3300B095D8 /* Extensions+TextField.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Extensions+TextField.swift"; sourceTree = "<group>"; };
+		AAF81A812B911AE500B095D8 /* HomeTabBarVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTabBarVC.swift; sourceTree = "<group>"; };
+		AAF81A832B9125C700B095D8 /* LoginModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginModel.swift; sourceTree = "<group>"; };
+		AAF81A852B9126E900B095D8 /* Result.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Result.swift; sourceTree = "<group>"; };
+		AAF81A862B9126E900B095D8 /* AppApi.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppApi.swift; sourceTree = "<group>"; };
+		AAF81A872B9126E900B095D8 /* Connectivity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Connectivity.swift; sourceTree = "<group>"; };
+		AAF81A882B9126E900B095D8 /* Url.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Url.swift; sourceTree = "<group>"; };
+		AAF81A892B9126E900B095D8 /* DataResponseErorr.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataResponseErorr.swift; sourceTree = "<group>"; };
+		AAF81A8F2B912E7A00B095D8 /* AlertManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertManger.swift; sourceTree = "<group>"; };
+		AAF81A912B912EFE00B095D8 /* HelperManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperManger.swift; sourceTree = "<group>"; };
+		AAF81A932B92574300B095D8 /* ChatModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModel.swift; sourceTree = "<group>"; };
+		AAF81A952B92583F00B095D8 /* ChatVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatVC.swift; sourceTree = "<group>"; };
+		AAF81A972B92B0FE00B095D8 /* imageManger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = imageManger.swift; sourceTree = "<group>"; };
+		AAF81A992B92C17900B095D8 /* ClaimVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaimVC.swift; sourceTree = "<group>"; };
+		AAF81A9B2B92D81C00B095D8 /* HomeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeModel.swift; sourceTree = "<group>"; };
+		AAF81A9D2B92E49600B095D8 /* RN.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = RN.png; sourceTree = "<group>"; };
+		AAF81A9F2B92E4A400B095D8 /* DM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = DM.png; sourceTree = "<group>"; };
+		AAF81AA12B92E64B00B095D8 /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
+		AAF81AA32B92E7D100B095D8 /* رقابة نووية.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "رقابة نووية.jpg"; sourceTree = "<group>"; };
+		AAF81AA52B92E96E00B095D8 /* HomeMenuCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeMenuCell.swift; sourceTree = "<group>"; };
+		AAF81AA62B92E96E00B095D8 /* HomeMenuCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = HomeMenuCell.xib; sourceTree = "<group>"; };
+		AAF81AA92B92F34500B095D8 /* Extensions+Cardview.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Extensions+Cardview.swift"; sourceTree = "<group>"; };
+		AAF81AAB2B92F88F00B095D8 /* NextVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextVC.swift; sourceTree = "<group>"; };
+		AAF81AAE2B92FEBF00B095D8 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		AAF81AB22B92FF3100B095D8 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AAF81AB42B92FF3400B095D8 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D69BDB4AFBB084942E6AA93A /* Pods-Ajeer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajeer.debug.xcconfig"; path = "Target Support Files/Pods-Ajeer/Pods-Ajeer.debug.xcconfig"; sourceTree = "<group>"; };
+		E46A8625E5A2BE111218BB44 /* Pods-AjeerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AjeerTests.release.xcconfig"; path = "Target Support Files/Pods-AjeerTests/Pods-AjeerTests.release.xcconfig"; sourceTree = "<group>"; };
+		F81ECCFAA52B70505C73844B /* Pods-JAZANTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JAZANTests.debug.xcconfig"; path = "Target Support Files/Pods-JAZANTests/Pods-JAZANTests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAE0598B2B7A6E7E00C05B0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7620FA2EF6EAA13585AC4E8E /* Pods_JAZAN.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059A12B7A6E8100C05B0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D344C58397A677A351BA7BF /* Pods_JAZANTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059AB2B7A6E8100C05B0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				414C49E271A857C82E62581F /* Pods_JAZAN_JAZANUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9ED560BE698DEBC68DF7C007 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A5BF717C54285DE2A92F0507 /* Pods_JAZAN.framework */,
+				48D2F662CA559A52E7D9A220 /* Pods_JAZAN_JAZANUITests.framework */,
+				2DBC4926B90D1D3A41BDA02A /* Pods_JAZANTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AAE059852B7A6E7D00C05B0C = {
+			isa = PBXGroup;
+			children = (
+				AAE059902B7A6E7E00C05B0C /* JAZAN */,
+				AAE059A72B7A6E8100C05B0C /* JAZANTests */,
+				AAE059B12B7A6E8100C05B0C /* JAZANUITests */,
+				AAE0598F2B7A6E7E00C05B0C /* Products */,
+				C2903DC34CB358C7C15571F6 /* Pods */,
+				9ED560BE698DEBC68DF7C007 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		AAE0598F2B7A6E7E00C05B0C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAE0598E2B7A6E7E00C05B0C /* JAZAN.app */,
+				AAE059A42B7A6E8100C05B0C /* JAZANTests.xctest */,
+				AAE059AE2B7A6E8100C05B0C /* JAZANUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAE059902B7A6E7E00C05B0C /* JAZAN */ = {
+			isa = PBXGroup;
+			children = (
+				AAE059C62B7A710000C05B0C /* SupportFiles */,
+				AAE059C42B7A70B400C05B0C /* Assets */,
+				AAE059CA2B7A713600C05B0C /* Images */,
+				AAE059C92B7A712F00C05B0C /* Fonts */,
+				AAE059C82B7A712800C05B0C /* Langauge */,
+				AAE059C52B7A70C000C05B0C /* Extenstions */,
+				AAE059CB2B7A721800C05B0C /* Mangers */,
+				AAE059C72B7A711000C05B0C /* Networking */,
+				AAE059C12B7A707900C05B0C /* Model */,
+				AAE059C22B7A708A00C05B0C /* View */,
+				AAE059C32B7A709300C05B0C /* Controller */,
+				AAE0599F2B7A6E8100C05B0C /* Info.plist */,
+			);
+			path = JAZAN;
+			sourceTree = "<group>";
+		};
+		AAE059A72B7A6E8100C05B0C /* JAZANTests */ = {
+			isa = PBXGroup;
+			children = (
+				AAE059A82B7A6E8100C05B0C /* JAZANTests.swift */,
+			);
+			path = JAZANTests;
+			sourceTree = "<group>";
+		};
+		AAE059B12B7A6E8100C05B0C /* JAZANUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AAE059B22B7A6E8100C05B0C /* JAZANUITests.swift */,
+				AAE059B42B7A6E8100C05B0C /* JAZANUITestsLaunchTests.swift */,
+			);
+			path = JAZANUITests;
+			sourceTree = "<group>";
+		};
+		AAE059C12B7A707900C05B0C /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A832B9125C700B095D8 /* LoginModel.swift */,
+				AAF81A932B92574300B095D8 /* ChatModel.swift */,
+				AAF81A9B2B92D81C00B095D8 /* HomeModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		AAE059C22B7A708A00C05B0C /* View */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81AA52B92E96E00B095D8 /* HomeMenuCell.swift */,
+				AAF81AA62B92E96E00B095D8 /* HomeMenuCell.xib */,
+				AAE059972B7A6E7E00C05B0C /* Main.storyboard */,
+				AAE0599C2B7A6E8100C05B0C /* LaunchScreen.storyboard */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		AAE059C32B7A709300C05B0C /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				AAE059952B7A6E7E00C05B0C /* ViewController.swift */,
+				AAF81A6B2B91091200B095D8 /* SplachVC.swift */,
+				AAF81A6D2B91092400B095D8 /* LangaugeVC.swift */,
+				AAF81A6F2B91094C00B095D8 /* LoginVC.swift */,
+				AAF81A812B911AE500B095D8 /* HomeTabBarVC.swift */,
+				AAF81AA12B92E64B00B095D8 /* HomeVC.swift */,
+				AAF81A952B92583F00B095D8 /* ChatVC.swift */,
+				AAF81A992B92C17900B095D8 /* ClaimVC.swift */,
+				AAF81AAB2B92F88F00B095D8 /* NextVC.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		AAE059C42B7A70B400C05B0C /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				AAE0599A2B7A6E8100C05B0C /* Assets.xcassets */,
+				AAF81A692B9107AF00B095D8 /* Colors.xcassets */,
+			);
+			path = Assets;
+			sourceTree = "<group>";
+		};
+		AAE059C52B7A70C000C05B0C /* Extenstions */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A7F2B910F3300B095D8 /* Extensions+TextField.swift */,
+				AAF81AA92B92F34500B095D8 /* Extensions+Cardview.swift */,
+			);
+			path = Extenstions;
+			sourceTree = "<group>";
+		};
+		AAE059C62B7A710000C05B0C /* SupportFiles */ = {
+			isa = PBXGroup;
+			children = (
+				AAE059912B7A6E7E00C05B0C /* AppDelegate.swift */,
+				AAE059932B7A6E7E00C05B0C /* SceneDelegate.swift */,
+			);
+			path = SupportFiles;
+			sourceTree = "<group>";
+		};
+		AAE059C72B7A711000C05B0C /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A862B9126E900B095D8 /* AppApi.swift */,
+				AAF81A872B9126E900B095D8 /* Connectivity.swift */,
+				AAF81A892B9126E900B095D8 /* DataResponseErorr.swift */,
+				AAF81A852B9126E900B095D8 /* Result.swift */,
+				AAF81A882B9126E900B095D8 /* Url.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		AAE059C82B7A712800C05B0C /* Langauge */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A742B910D6600B095D8 /* Languages.swift */,
+				AAF81A732B910D6600B095D8 /* Localizer.swift */,
+				AAF81AB32B92FF3100B095D8 /* Localizable.strings */,
+			);
+			path = Langauge;
+			sourceTree = "<group>";
+		};
+		AAE059C92B7A712F00C05B0C /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		AAE059CA2B7A713600C05B0C /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A652B91055200B095D8 /* JAZAN-LOGO.png */,
+				AAF81A672B9106CB00B095D8 /* Backround.jpeg */,
+				AAF81A9F2B92E4A400B095D8 /* DM.png */,
+				AAF81AA32B92E7D100B095D8 /* رقابة نووية.jpg */,
+				AAF81A9D2B92E49600B095D8 /* RN.png */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+		AAE059CB2B7A721800C05B0C /* Mangers */ = {
+			isa = PBXGroup;
+			children = (
+				AAF81A792B910DD900B095D8 /* ConfigManger.swift */,
+				AAF81A7D2B910EE000B095D8 /* AppColorManger.swift */,
+				AAF81A712B910B8400B095D8 /* NavigationManger.swift */,
+				AAF81A772B910D7800B095D8 /* DefaultManger.swift */,
+				AAF81A7B2B910E9F00B095D8 /* UtilitsManger.swift */,
+				AAF81A8F2B912E7A00B095D8 /* AlertManger.swift */,
+				AAF81A912B912EFE00B095D8 /* HelperManger.swift */,
+				AAF81A972B92B0FE00B095D8 /* imageManger.swift */,
+			);
+			path = Mangers;
+			sourceTree = "<group>";
+		};
+		C2903DC34CB358C7C15571F6 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D69BDB4AFBB084942E6AA93A /* Pods-Ajeer.debug.xcconfig */,
+				78B767BE1222D30B12BABB70 /* Pods-Ajeer.release.xcconfig */,
+				468E4EB62F7C94060BB0360F /* Pods-Ajeer-AjeerUITests.debug.xcconfig */,
+				3025A9893D97087CB994459A /* Pods-Ajeer-AjeerUITests.release.xcconfig */,
+				074CF7B64B3049D088EC4C9A /* Pods-AjeerTests.debug.xcconfig */,
+				E46A8625E5A2BE111218BB44 /* Pods-AjeerTests.release.xcconfig */,
+				8B53914D0F3191B0662A51CE /* Pods-JAZAN.debug.xcconfig */,
+				49984ABD8F2902E89B7EE0B1 /* Pods-JAZAN.release.xcconfig */,
+				7D6BB589F2501944AEB1AD2D /* Pods-JAZAN-JAZANUITests.debug.xcconfig */,
+				7092F539C15126661627F898 /* Pods-JAZAN-JAZANUITests.release.xcconfig */,
+				F81ECCFAA52B70505C73844B /* Pods-JAZANTests.debug.xcconfig */,
+				9C1E78F01C9E587D382584A9 /* Pods-JAZANTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAE0598D2B7A6E7E00C05B0C /* JAZAN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE059B82B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZAN" */;
+			buildPhases = (
+				3DC3AACB04BB85AA300163E0 /* [CP] Check Pods Manifest.lock */,
+				AAE0598A2B7A6E7E00C05B0C /* Sources */,
+				AAE0598B2B7A6E7E00C05B0C /* Frameworks */,
+				AAE0598C2B7A6E7E00C05B0C /* Resources */,
+				28E3F3D0726574322C9362B2 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JAZAN;
+			productName = Ajeer;
+			productReference = AAE0598E2B7A6E7E00C05B0C /* JAZAN.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AAE059A32B7A6E8100C05B0C /* JAZANTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE059BB2B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZANTests" */;
+			buildPhases = (
+				E1B775802595FF9E72037642 /* [CP] Check Pods Manifest.lock */,
+				AAE059A02B7A6E8100C05B0C /* Sources */,
+				AAE059A12B7A6E8100C05B0C /* Frameworks */,
+				AAE059A22B7A6E8100C05B0C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAE059A62B7A6E8100C05B0C /* PBXTargetDependency */,
+			);
+			name = JAZANTests;
+			productName = AjeerTests;
+			productReference = AAE059A42B7A6E8100C05B0C /* JAZANTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AAE059AD2B7A6E8100C05B0C /* JAZANUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAE059BE2B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZANUITests" */;
+			buildPhases = (
+				C274D2B4D96B8514CD92D949 /* [CP] Check Pods Manifest.lock */,
+				AAE059AA2B7A6E8100C05B0C /* Sources */,
+				AAE059AB2B7A6E8100C05B0C /* Frameworks */,
+				AAE059AC2B7A6E8100C05B0C /* Resources */,
+				A2E3C69C3D5D7D03A8164380 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAE059B02B7A6E8100C05B0C /* PBXTargetDependency */,
+			);
+			name = JAZANUITests;
+			productName = AjeerUITests;
+			productReference = AAE059AE2B7A6E8100C05B0C /* JAZANUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAE059862B7A6E7D00C05B0C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					AAE0598D2B7A6E7E00C05B0C = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					AAE059A32B7A6E8100C05B0C = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = AAE0598D2B7A6E7E00C05B0C;
+					};
+					AAE059AD2B7A6E8100C05B0C = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = AAE0598D2B7A6E7E00C05B0C;
+					};
+				};
+			};
+			buildConfigurationList = AAE059892B7A6E7D00C05B0C /* Build configuration list for PBXProject "JAZAN" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+			);
+			mainGroup = AAE059852B7A6E7D00C05B0C;
+			productRefGroup = AAE0598F2B7A6E7E00C05B0C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAE0598D2B7A6E7E00C05B0C /* JAZAN */,
+				AAE059A32B7A6E8100C05B0C /* JAZANTests */,
+				AAE059AD2B7A6E8100C05B0C /* JAZANUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAE0598C2B7A6E7E00C05B0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAF81A682B9106CC00B095D8 /* Backround.jpeg in Resources */,
+				AAE0599E2B7A6E8100C05B0C /* LaunchScreen.storyboard in Resources */,
+				AAF81AB12B92FF3100B095D8 /* Localizable.strings in Resources */,
+				AAF81A9E2B92E49700B095D8 /* RN.png in Resources */,
+				AAE0599B2B7A6E8100C05B0C /* Assets.xcassets in Resources */,
+				AAF81AA02B92E4A500B095D8 /* DM.png in Resources */,
+				AAF81AA82B92E96F00B095D8 /* HomeMenuCell.xib in Resources */,
+				AAF81A6A2B9107AF00B095D8 /* Colors.xcassets in Resources */,
+				AAF81AA42B92E7D100B095D8 /* رقابة نووية.jpg in Resources */,
+				AAE059992B7A6E7E00C05B0C /* Main.storyboard in Resources */,
+				AAF81A662B91055200B095D8 /* JAZAN-LOGO.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059A22B7A6E8100C05B0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059AC2B7A6E8100C05B0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		28E3F3D0726574322C9362B2 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JAZAN/Pods-JAZAN-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JAZAN/Pods-JAZAN-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JAZAN/Pods-JAZAN-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3DC3AACB04BB85AA300163E0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JAZAN-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A2E3C69C3D5D7D03A8164380 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JAZAN-JAZANUITests/Pods-JAZAN-JAZANUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JAZAN-JAZANUITests/Pods-JAZAN-JAZANUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JAZAN-JAZANUITests/Pods-JAZAN-JAZANUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C274D2B4D96B8514CD92D949 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JAZAN-JAZANUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E1B775802595FF9E72037642 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-JAZANTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAE0598A2B7A6E7E00C05B0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAF81A722B910B8400B095D8 /* NavigationManger.swift in Sources */,
+				AAF81AA72B92E96F00B095D8 /* HomeMenuCell.swift in Sources */,
+				AAF81A6E2B91092400B095D8 /* LangaugeVC.swift in Sources */,
+				AAF81A8C2B9126EA00B095D8 /* Connectivity.swift in Sources */,
+				AAF81A8E2B9126EA00B095D8 /* DataResponseErorr.swift in Sources */,
+				AAE059962B7A6E7E00C05B0C /* ViewController.swift in Sources */,
+				AAF81A822B911AE600B095D8 /* HomeTabBarVC.swift in Sources */,
+				AAF81A702B91094C00B095D8 /* LoginVC.swift in Sources */,
+				AAF81A842B9125C700B095D8 /* LoginModel.swift in Sources */,
+				AAF81A9A2B92C17900B095D8 /* ClaimVC.swift in Sources */,
+				AAF81A6C2B91091200B095D8 /* SplachVC.swift in Sources */,
+				AAF81A982B92B0FF00B095D8 /* imageManger.swift in Sources */,
+				AAF81A962B92583F00B095D8 /* ChatVC.swift in Sources */,
+				AAF81AAA2B92F34600B095D8 /* Extensions+Cardview.swift in Sources */,
+				AAF81A922B912EFE00B095D8 /* HelperManger.swift in Sources */,
+				AAF81A782B910D7800B095D8 /* DefaultManger.swift in Sources */,
+				AAF81A942B92574300B095D8 /* ChatModel.swift in Sources */,
+				AAF81A8B2B9126EA00B095D8 /* AppApi.swift in Sources */,
+				AAE059922B7A6E7E00C05B0C /* AppDelegate.swift in Sources */,
+				AAF81A902B912E7A00B095D8 /* AlertManger.swift in Sources */,
+				AAF81A802B910F3400B095D8 /* Extensions+TextField.swift in Sources */,
+				AAF81A7E2B910EE000B095D8 /* AppColorManger.swift in Sources */,
+				AAF81A7A2B910DD900B095D8 /* ConfigManger.swift in Sources */,
+				AAF81A7C2B910E9F00B095D8 /* UtilitsManger.swift in Sources */,
+				AAE059942B7A6E7E00C05B0C /* SceneDelegate.swift in Sources */,
+				AAF81AA22B92E64B00B095D8 /* HomeVC.swift in Sources */,
+				AAF81A8A2B9126EA00B095D8 /* Result.swift in Sources */,
+				AAF81A9C2B92D81C00B095D8 /* HomeModel.swift in Sources */,
+				AAF81A752B910D6600B095D8 /* Localizer.swift in Sources */,
+				AAF81A762B910D6600B095D8 /* Languages.swift in Sources */,
+				AAF81A8D2B9126EA00B095D8 /* Url.swift in Sources */,
+				AAF81AAC2B92F88F00B095D8 /* NextVC.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059A02B7A6E8100C05B0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAE059A92B7A6E8100C05B0C /* JAZANTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAE059AA2B7A6E8100C05B0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAE059B52B7A6E8100C05B0C /* JAZANUITestsLaunchTests.swift in Sources */,
+				AAE059B32B7A6E8100C05B0C /* JAZANUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AAE059A62B7A6E8100C05B0C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAE0598D2B7A6E7E00C05B0C /* JAZAN */;
+			targetProxy = AAE059A52B7A6E8100C05B0C /* PBXContainerItemProxy */;
+		};
+		AAE059B02B7A6E8100C05B0C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AAE0598D2B7A6E7E00C05B0C /* JAZAN */;
+			targetProxy = AAE059AF2B7A6E8100C05B0C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AAE059972B7A6E7E00C05B0C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AAE059982B7A6E7E00C05B0C /* Base */,
+				AAA11AEC2B9762DB00B23FF6 /* ar */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		AAE0599C2B7A6E8100C05B0C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AAE0599D2B7A6E8100C05B0C /* Base */,
+				AAF81AAE2B92FEBF00B095D8 /* ar */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		AAF81AB32B92FF3100B095D8 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AAF81AB22B92FF3100B095D8 /* en */,
+				AAF81AB42B92FF3400B095D8 /* ar */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		AAE059B62B7A6E8100C05B0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAE059B72B7A6E8100C05B0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AAE059B92B7A6E8100C05B0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B53914D0F3191B0662A51CE /* Pods-JAZAN.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JAZAN/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "University-Cer";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Main.storyboard;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.JAZAN;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AAE059BA2B7A6E8100C05B0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 49984ABD8F2902E89B7EE0B1 /* Pods-JAZAN.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JAZAN/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "University-Cer";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = Main.storyboard;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.JAZAN;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AAE059BC2B7A6E8100C05B0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F81ECCFAA52B70505C73844B /* Pods-JAZANTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.AjeerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JAZAN.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JAZAN";
+			};
+			name = Debug;
+		};
+		AAE059BD2B7A6E8100C05B0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9C1E78F01C9E587D382584A9 /* Pods-JAZANTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.AjeerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JAZAN.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JAZAN";
+			};
+			name = Release;
+		};
+		AAE059BF2B7A6E8100C05B0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D6BB589F2501944AEB1AD2D /* Pods-JAZAN-JAZANUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.AjeerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ajeer;
+			};
+			name = Debug;
+		};
+		AAE059C02B7A6E8100C05B0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7092F539C15126661627F898 /* Pods-JAZAN-JAZANUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BUTL36UFM4;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otherlogic.AjeerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ajeer;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAE059892B7A6E7D00C05B0C /* Build configuration list for PBXProject "JAZAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE059B62B7A6E8100C05B0C /* Debug */,
+				AAE059B72B7A6E8100C05B0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE059B82B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE059B92B7A6E8100C05B0C /* Debug */,
+				AAE059BA2B7A6E8100C05B0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE059BB2B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZANTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE059BC2B7A6E8100C05B0C /* Debug */,
+				AAE059BD2B7A6E8100C05B0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAE059BE2B7A6E8100C05B0C /* Build configuration list for PBXNativeTarget "JAZANUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAE059BF2B7A6E8100C05B0C /* Debug */,
+				AAE059C02B7A6E8100C05B0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAE059862B7A6E7D00C05B0C /* Project object */;
+}
